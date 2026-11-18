@@ -797,11 +797,11 @@ a,button,summary,label,.slot,.choice,.cat,.tab{-webkit-tap-highlight-color:trans
         <p class="hero-lede">Hounslow Wolves FC is an FA England Accredited men's club in West London. Saturday first team in the MCFL Saturday Division One West, two Sunday sides in the NSMBL, and a five-a-side squad on the tournament circuit. Est. 2020.</p>
       <aside class="next" aria-label="Next fixture" id="nextCard">
         <div class="row"><span class="eyebrow">Next fixture · Saturdays</span><span class="num" id="nextDate" style="color:var(--muted);font-size:13px"></span></div>
-        <div class="teams">East Sheen vs <em>Hounslow Wolves</em></div>
+        <div class="teams">Ruislip Rangers vs <em>Hounslow Wolves</em></div>
         <div class="count" id="count" aria-live="off">
           <div><b id="cd">0</b><small>Days</small></div><div><b id="ch">0</b><small>Hrs</small></div><div><b id="cm">0</b><small>Min</small></div><div><b id="cs">0</b><small>Sec</small></div>
         </div>
-        <div class="row" style="font-size:13px;color:var(--muted)"><span id="nextMeta">MCFL Saturday Division One West · Away · Rosslyn Park FC</span><a href="#fixtures" style="color:var(--orange);text-decoration:none;font-weight:600">All fixtures →</a></div>
+        <div class="row" style="font-size:13px;color:var(--muted)"><span id="nextMeta">MCFL Saturday Division One West · Away · Kings College Playing Fields</span><a href="#fixtures" style="color:var(--orange);text-decoration:none;font-weight:600">All fixtures →</a></div>
         <div class="next-acts"><a class="btn btn-primary" id="calBtn" href="#" target="_blank" rel="noopener">Add to calendar</a><button class="btn btn-ghost" id="shareBtn" type="button">Share</button></div>
         <div class="next-status" id="nextStatus"></div>
       </aside>
@@ -1228,7 +1228,7 @@ const CONFIG = {
   paypalLink: "",                                      // bookings
   paypalShopLink: "",                                  // club shop checkout
   paypalSubsLink: "",                                  // player subs payment                                      // PayPal payment link for bookings (set once created)
-  nextFixture: "2026-11-14T14:00:00",                  // fallback only — the hero reads CONFIG.fixtures; East Sheen v Hounslow Wolves 14 Nov
+  nextFixture: "2026-11-21T14:00:00",                  // fallback only — the hero reads CONFIG.fixtures; Ruislip Rangers v Hounslow Wolves 21 Nov
   prices: { trial: 10, session: 8, monthly: 40, annual: 150 },   // placeholders
   teams: [
     { id:"sat",   name:"Wolves Saturdays", sub:"First team", cat:"sat",   league:"MCFL Saturday Division One West", cups:"Middlesex County Cup · League Cup", day:"Wednesday", time:"20:15–22:00", venue:"Brunel University, Uxbridge", home:"Hayes & Yeading United FC (astro), Hayes", coach:"Tarren Patel", spots:3, level:"Step 7 standard · competitive" },
@@ -1238,14 +1238,15 @@ const CONFIG = {
   ],
   fixtures: {
     sat: [   // MCFL Saturday Division One West — source: Mitoo (LeagueCode MDX2026, DivisionID 101). Saturday KO 14:00.
-      { d:"2026-11-14", t:"14:00", comp:"MCFL Saturday Division One West", h:"East Sheen", a:"Hounslow Wolves", venue:"Rosslyn Park FC (A)" },
       { d:"2026-11-21", t:"14:00", comp:"MCFL Saturday Division One West", h:"Ruislip Rangers", a:"Hounslow Wolves", venue:"Ruislip Rangers (A)" },
       { d:"2026-11-28", t:"14:00", comp:"MCFL Saturday Division One West", h:"CB Hounslow & Abbots Senior Reserves", a:"Hounslow Wolves", venue:"CB Hounslow & Abbots (A)" },
       { d:"2026-12-05", t:"14:00", comp:"MCFL Saturday Division One West", h:"AFC Southall", a:"Hounslow Wolves", venue:"Brunel University Sports Complex (A)" },
-      { d:"2026-12-12", t:"14:00", comp:"MCFL Saturday Division One West", h:"Hounslow Wolves", a:"Wiseman West", venue:"SKYex Community Stadium, Hayes (H)" }
+      { d:"2026-12-19", t:"14:00", comp:"MCFL Saturday Division One West", h:"London Park United", a:"Hounslow Wolves", venue:"Gunnersbury Park Sports Hub (A)" }
     ],
     sun: [   // "Hounslow Wolves Sunday" on FA Full-Time = the club's SUNDAY 1s — NSMBL Premier Division
-      { d:"2026-11-22", t:"10:10", comp:"London Sunday Trophy", h:"Hounslow Wolves 1s", a:"AFC Broomwood", venue:"Cranford Community College (H)" }
+      { d:"2026-11-22", t:"10:10", comp:"London Sunday Trophy", h:"Hounslow Wolves 1s", a:"AFC Broomwood", venue:"Cranford Community College (H)" },
+      { d:"2026-11-22", t:"10:30", comp:"NSMBL Premier", h:"Hounslow Wolves 1s", a:"SC Teddington", venue:"Cranford Community College (H)" },
+      { d:"2026-12-13", t:"10:30", comp:"Surrey Sunday Challenge Cup", h:"Trades", a:"Hounslow Wolves 1s", venue:"The Tradesman Arms (A)" }
     ],
     sun1: [  // "Hounslow Wolves Sunday XI" on FA Full-Time = the club's SUNDAY XIs — NSMBL Division One
       { d:"2027-02-14", t:"10:30", comp:"Middlesex FA Sunday Junior Cup", h:"Hounslow Wolves XIs", a:"North London Athletic Pantel", venue:"Cranford Community College (H)" }
@@ -1254,6 +1255,7 @@ const CONFIG = {
   },
   results: {
     sat: [
+      { d:"2026-11-14", comp:"MCFL Division One West", h:"East Sheen", a:"Hounslow Wolves", s:"0–2", note:"Abdali, Ali · MOTM PK", r:"w" },
       { d:"2026-11-07", comp:"President's Division One Cup · R2", h:"Hounslow Wolves", a:"Rose", s:"3–1", note:"Njoroge 2, Abdali · MOTM Ibby · into the quarter-finals", r:"w" },
       { d:"2026-10-17", comp:"Middlesex FA Intermediate Cup · R1", h:"Hounslow Wolves", a:"LBS Lions", s:"0–1", r:"l" },
       { d:"2026-10-10", comp:"MCFL Division One West", h:"Hounslow Wolves", a:"Ruislip Town", s:"2–2", note:"Abdali, Zaheed", r:"d" },
@@ -1263,6 +1265,7 @@ const CONFIG = {
       { d:"2026-09-12", comp:"MCFL Division One West", h:"Hounslow Wolves", a:"Townmead", s:"3–2", r:"w" }
     ],
     sun: [
+      { d:"2026-11-15", comp:"NSMBL Premier", h:"Bedfont Sunday", a:"Hounslow Wolves 1s", s:"2–1", note:"Karan · HT 1–0", r:"l" },
       { d:"2026-11-01", comp:"Middlesex FA Sunday Intermediate Cup · R2", h:"Old Southall", a:"Hounslow Wolves 1s", s:"2–7", note:"Abdali, Jaytee, Yuvi, Jack, Isaac, Ali, Gio · MOTM Jaytee · through to the next round", r:"w" },
       { d:"2026-10-18", comp:"NSMBL Sunday Cup", h:"Hounslow Wolves 1s", a:"ECS Classic XI FC 1st", s:"1–4", note:"HT 1–3", r:"l" },
       { d:"2026-10-11", comp:"Middlesex FA Sunday Intermediate Cup", h:"Hounslow Wolves 1s", a:"Burreli Camden First", s:"3–3", note:"Won 5–4 on pens · through to round 2", r:"w" },
@@ -1272,6 +1275,7 @@ const CONFIG = {
       { d:"2026-09-13", comp:"NSMBL Premier", h:"Hounslow Wolves 1s", a:"Bedfont Sunday", s:"2–2", r:"d" }
     ],
     sun1: [
+      { d:"2026-11-15", comp:"NSMBL Division One", h:"Sunbury Stingrays", a:"Hounslow Wolves XIs", s:"3–0", r:"l" },
       { d:"2026-11-08", comp:"AFA Sunday Cup", h:"Hounslow Wolves XIs", a:"Junction Elite", s:"7–3", note:"Nikhil 3, Billz 2, Mehdi, Isaac · MOTM Nikhil · into the last 16", r:"w" },
       { d:"2026-11-01", comp:"NSMBL Division One", h:"Hounslow Wolves XIs", a:"SSM FC", s:"4–0", note:"Tushar 2, Indy, Aden · MOTM Tushar", r:"w" },
       { d:"2026-10-18", comp:"NSMBL Division One", h:"A.F.C. Tattenham", a:"Hounslow Wolves XIs", s:"2–0", r:"l" },
@@ -1283,17 +1287,18 @@ const CONFIG = {
     ]
   },
   tables: {
-   sat: { name:"MCFL Saturday Division One West", updated:"9 Nov 2026", rows:[
-    ["Ickenham",7,6,0,1,23,8,18],["Ruislip Rangers",6,5,1,0,24,6,16],["Hounslow Wolves",4,3,1,0,10,5,10],["AFC Southall",4,3,0,1,17,9,9],["London Park United",5,3,0,2,9,6,9],["Townmead",6,3,0,3,8,9,9],["Ruislip Town",5,2,2,1,13,10,8],["Barnes",6,1,1,4,8,17,4],["Wiseman West",6,1,0,5,3,15,3],["East Sheen",6,0,1,5,6,21,1],["CB Hounslow & Abbots Senior Reserves",5,0,0,5,4,19,0]
+   sat: { name:"MCFL Saturday Division One West", updated:"18 Nov 2026", rows:[
+    ["Ickenham",8,6,0,2,24,11,18],["Ruislip Rangers",6,5,1,0,24,6,16],["Hounslow Wolves",5,4,1,0,12,5,13],["London Park United",6,4,0,2,12,7,12],["AFC Southall",4,3,0,1,17,9,9],["Townmead",6,3,0,3,8,9,9],["Ruislip Town",5,2,2,1,13,10,8],["Barnes",6,1,1,4,8,17,4],["CB Hounslow & Abbots Senior Reserves",6,1,0,5,6,19,3],["Wiseman West",7,1,0,6,3,17,3],["East Sheen",7,0,1,6,6,23,1]
    ] },
-   sun: { name:"NSMBL Premier Division", updated:"9 Nov 2026", rows:[
-    ["Shire United",5,3,1,1,10,7,10],["Kingston Elite",3,3,0,0,12,1,9],["Brentford Town FC",3,2,1,0,12,7,7],["Hounslow Wolves 1s",4,1,1,2,11,10,4],["Bedfont Sunday",2,0,1,1,4,8,1],["SC Teddington",5,0,0,5,1,17,0]
+   sun: { name:"NSMBL Premier Division", updated:"18 Nov 2026", rows:[
+    ["Brentford Town FC",4,3,1,0,16,10,10],["Shire United",5,3,1,1,10,7,10],["Kingston Elite",3,3,0,0,12,1,9],["Hounslow Wolves 1s",5,1,1,3,12,12,4],["Bedfont Sunday",3,1,1,1,6,9,4],["SC Teddington",6,0,0,6,4,21,0]
    ] },
-   sun1: { name:"NSMBL Division One", updated:"9 Nov 2026", rows:[
-    ["A.F.C. Tattenham",7,5,1,1,17,7,16],["Hounslow Wolves XIs",5,4,0,1,13,3,12],["Ashford Rangers",7,2,3,2,15,14,9],["Chiswick Athletic FC",6,2,1,3,20,17,7],["Surbiton Lions",7,1,4,2,20,17,7],["Hanworth Sports",2,2,0,0,6,0,6],["Sunbury Stingrays",6,1,2,3,8,18,5],["SSM FC",3,1,1,1,6,9,4],["London Olympia FC Sunday",7,0,2,5,9,29,2]
+   sun1: { name:"NSMBL Division One", updated:"18 Nov 2026", rows:[
+    ["A.F.C. Tattenham",8,5,2,1,17,7,17],["Hounslow Wolves XIs",6,4,0,2,13,6,12],["Ashford Rangers",7,2,3,2,15,14,9],["Sunbury Stingrays",7,2,2,3,11,18,8],["Chiswick Athletic FC",6,2,1,3,20,17,7],["Surbiton Lions",7,1,4,2,20,17,7],["Hanworth Sports",2,2,0,0,6,0,6],["SSM FC",4,1,2,1,6,9,5],["London Olympia FC Sunday",7,0,2,5,9,29,2]
    ] }
   },
   news: [   // newest first; the site shows the 4 most recent. Updated fortnightly (scheduled task).
+    { d:"2026-11-16", t:"Saturdays unbeaten after five; a tough Sunday for both sides", p:"A 2–0 win at East Sheen — Abdali and Ali on the scoresheet, PK man of the match — keeps the Saturdays unbeaten in Division One West: third, with games in hand on the two clubs above. The Sunday 1s went down 2–1 at Bedfont (Karan) and the XIs lost 3–0 at Sunbury Stingrays, though the XIs stay second in Division One. Next up: Ruislip Rangers away on Saturday, then the 1s at home at Cranford on Sunday." },
     { d:"2026-11-09", t:"Cup weekend: all three squads through", p:"The Saturdays beat Rose 3–1 at the SKYex to reach the quarter-finals of the President's Division One Cup — Njoroge twice and Abdali, with Ibby man of the match. The Sunday 1s won 7–2 at Old Southall in the Middlesex Intermediate Cup, and the XIs followed a 4–0 league win over SSM FC with a 7–3 AFA Cup win over Junction Elite (Nikhil hat-trick) to reach the last 16 — they sit second in Division One. Next up: East Sheen away, Saturday 14 November, 2pm." },
     { d:"2026-10-18", t:"Top-of-the-table test: Ickenham at the SKYex on Saturday", p:"Three wins and a draw from four league games have the Saturdays third, and leaders Ickenham come to Hayes on 24 October (2pm). It follows a narrow 0–1 Intermediate Cup exit to LBS Lions; the President's Division One Cup run continues at home to Rose on 28 November." },
     { d:"2026-10-18", t:"Sunday XIs sit second after a flying start", p:"Three wins from four in NSMBL Division One — 3–0 v Surbiton Lions, 2–0 at Ashford Rangers and 4–1 v Chiswick Athletic — plus a 6–1 Middlesex Junior Cup win at Larkspur Rovers. The 1s beat SC Teddington 3–0 and edged Burreli Camden on penalties in the Middlesex Intermediate Cup." },
